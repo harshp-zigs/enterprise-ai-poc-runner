@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>De-Risk Enterprise AI Adoption With Focused Data-Grounding PoCs</title>
+<meta name="description" content="Learn how a focused data-grounding proof of concept de-risks enterprise AI adoption, with scope rules, a test set method, a comparison table and a checklist.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://harshp-zigs.github.io/enterprise-ai-poc-runner/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Enterprise AI PoC Runner Notes">
+<meta property="og:title" content="De-Risk Enterprise AI Adoption With Focused Data-Grounding PoCs">
+<meta property="og:description" content="Learn how a focused data-grounding proof of concept de-risks enterprise AI adoption, with scope rules, a test set method, a comparison table and a checklist.">
+<meta property="og:url" content="https://harshp-zigs.github.io/enterprise-ai-poc-runner/">
+<meta property="og:image" content="https://harshp-zigs.github.io/enterprise-ai-poc-runner/ai-data-grounding-poc-runner.jpg">
+<meta property="og:image:alt" content="Dashboard of a data-grounding proof of concept scoring AI answers against approved company sources">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site-header">
+  <p class="brand">Enterprise AI PoC Runner Notes</p>
+</header>
+<main id="main">
+<article>
+  <h1>De-Risk Enterprise AI Adoption With Focused Data-Grounding PoCs</h1>
+  <figure class="hero">
+    <img src="ai-data-grounding-poc-runner.jpg" alt="Dashboard of a data-grounding proof of concept scoring AI answers against approved company sources" width="1200" height="630">
+  </figure>
+  <p class="meta">Published <time datetime="2026-11-26">26 November 2026</time> | 5 minute read</p>
+
+  <p>Enterprise AI adoption stalls less often on technology than on trust. Leaders worry that a model will answer confidently from nowhere, expose the wrong record or fail on the messy data that runs the business. A focused proof of concept that grounds the model in your own data answers those worries in weeks, with evidence instead of opinion.</p>
+
+  <nav class="toc" aria-labelledby="toc-title">
+    <h2 id="toc-title">In this guide</h2>
+    <ol>
+      <li><a href="#stall">Why enterprise AI pilots stall</a></li>
+      <li><a href="#grounding">What data grounding means</a></li>
+      <li><a href="#scope">Choose a narrow scope</a></li>
+      <li><a href="#testset">Build the test set</a></li>
+      <li><a href="#comparison">PoC, pilot and production</a></li>
+      <li><a href="#security">Security and governance</a></li>
+      <li><a href="#results">Read the results</a></li>
+      <li><a href="#next">Decide the next step</a></li>
+      <li><a href="#checklist">PoC checklist</a></li>
+      <li><a href="#faq">Frequently asked questions</a></li>
+    </ol>
+  </nav>
+
+  <section aria-labelledby="stall">
+    <h2 id="stall">Why enterprise AI pilots stall</h2>
+    <p>Many pilots start with a broad goal such as improving productivity and end with a demo nobody can measure. Without a clear question, a clear dataset and a clear pass mark, every result is open to argument. A narrow proof of concept avoids that fate by deciding up front what success looks like.</p>
+  </section>
+
+  <section aria-labelledby="grounding">
+    <h2 id="grounding">What data grounding means</h2>
+    <p>Grounding means the model answers from approved company sources, such as policies, tickets and databases, and shows where each answer came from. An ungrounded model fills gaps with plausible guesses. A grounded one retrieves the relevant records first, then writes from them.</p>
+    <p>Teams that want results they can defend usually build <a href="https://zignuts.com/ai-services/ai-product-development/ai-poc-development-services?utm_source=seo_web2.0&amp;utm_medium=backlink&amp;utm_campaign=seo_referral&amp;utm_id=11" rel="noopener" target="_blank">structured AI PoC evaluation harnesses</a> that run the same questions through the system every time, score each answer against a known correct one and record the sources used.</p>
+  </section>
+
+  <section aria-labelledby="scope">
+    <h2 id="scope">Choose a narrow scope</h2>
+    <ol>
+      <li><strong>One workflow.</strong> Pick a task people already do, such as answering policy questions or triaging support tickets.</li>
+      <li><strong>One set of sources.</strong> Limit the data to the documents and systems that task truly needs.</li>
+      <li><strong>One owner.</strong> Name a business lead who can judge whether answers are good enough.</li>
+      <li><strong>One deadline.</strong> Four to six weeks keeps focus and forces a decision.</li>
+    </ol>
+  </section>
+
+  <section aria-labelledby="testset">
+    <h2 id="testset">Build the test set</h2>
+    <p>Collect 50 or more real questions from the people who do the work, along with the correct answer and the source for each. Include easy questions, hard ones and a few that should be refused because the data does not contain the answer. Hold back part of the set from the team tuning the system, so the final score stays honest.</p>
+  </section>
+
+  <section aria-labelledby="comparison">
+    <h2 id="comparison">PoC, pilot and production</h2>
+    <p>The table shows how the three stages differ.</p>
+    <div class="table-wrap" role="region" aria-label="Comparison table, scrollable" tabindex="0">
+      <table>
+        <caption class="sr-only">Comparison of proof of concept, pilot and production stages</caption>
+        <thead>
+          <tr><th scope="col">Factor</th><th scope="col">Proof of concept</th><th scope="col">Pilot</th><th scope="col">Production</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Purpose</th><td>Prove it works on your data</td><td>Test with real users</td><td>Run reliably</td></tr>
+          <tr><th scope="row">Duration</th><td>Weeks</td><td>Months</td><td>Ongoing</td></tr>
+          <tr><th scope="row">Users</th><td>Small test group</td><td>One team or region</td><td>Whole organization</td></tr>
+          <tr><th scope="row">Data</th><td>One focused source set</td><td>Wider but controlled</td><td>All approved sources</td></tr>
+          <tr><th scope="row">Success</th><td>Accuracy on a fixed test set</td><td>Adoption and time saved</td><td>Business outcomes</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section aria-labelledby="security">
+    <h2 id="security">Security and governance</h2>
+    <p>Treat the PoC as production for access rules. Respect existing permissions so people only see answers drawn from records they may open. Redact personal data where it is not needed, log every question and answer, and confirm where data is stored and processed. Keep a human review step for anything that leads to a decision.</p>
+  </section>
+
+  <section aria-labelledby="results">
+    <h2 id="results">Read the results</h2>
+    <p>Report more than one number. Track answer accuracy, whether the cited source supports the answer, how often the system correctly refuses, response time and cost per query. High accuracy with weak citations is a warning, because users cannot verify what they cannot trace.</p>
+  </section>
+
+  <section aria-labelledby="next">
+    <h2 id="next">Decide the next step</h2>
+    <p>Compare the results with the pass marks set at the start. If the system clears them, move to a pilot with real users. If it falls short, list the causes, such as missing data or unclear documents, and decide whether one more round is justified. Stopping is a valid and valuable result.</p>
+  </section>
+
+  <section aria-labelledby="checklist">
+    <h2 id="checklist">PoC checklist</h2>
+    <ul class="checklist">
+      <li><label><input type="checkbox"> Pick one workflow and one business owner</label></li>
+      <li><label><input type="checkbox"> List the approved data sources</label></li>
+      <li><label><input type="checkbox"> Write 50 or more real test questions</label></li>
+      <li><label><input type="checkbox"> Record the correct answer and source for each</label></li>
+      <li><label><input type="checkbox"> Set pass marks before testing</label></li>
+      <li><label><input type="checkbox"> Confirm access rules and logging</label></li>
+      <li><label><input type="checkbox"> Hold back part of the test set</label></li>
+      <li><label><input type="checkbox"> Schedule the go or stop review</label></li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="faq">
+    <h2 id="faq">Frequently asked questions</h2>
+    <details>
+      <summary>What is a data-grounding PoC?</summary>
+      <p>It is a short, focused test that checks whether an AI system can answer real work questions correctly from your approved data sources.</p>
+    </details>
+    <details>
+      <summary>How is a PoC different from a pilot?</summary>
+      <p>A PoC tests feasibility on a fixed set of questions. A pilot puts a working system in front of real users for a longer period.</p>
+    </details>
+    <details>
+      <summary>Do we need to clean all our data first?</summary>
+      <p>No. Clean only the sources the chosen workflow depends on. Cleaning everything delays learning and is rarely needed.</p>
+    </details>
+    <details>
+      <summary>How do we keep sensitive data safe?</summary>
+      <p>Apply existing access permissions, redact what is not needed, log all activity and confirm where data is stored and processed.</p>
+    </details>
+    <details>
+      <summary>What if the PoC fails?</summary>
+      <p>A failed PoC is still useful. It shows what is missing, saves the larger budget and points to what to fix before trying again.</p>
+    </details>
+  </section>
+
+  <section aria-labelledby="wrap">
+    <h2 id="wrap">Prove it small</h2>
+    <p>Choose one workflow, test it against your own data and let the evidence decide. Small, measured steps build the trust that large programs need.</p>
+  </section>
+</article>
+</main>
+<footer class="site-footer">
+  <p>Enterprise AI PoC Runner Notes. <a href="#main">Back to top</a></p>
+</footer>
+</body>
+</html>
